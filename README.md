@@ -70,7 +70,7 @@ a fullscreen dashboard presentation.
 
 ## Dashboard Preview
 
-Business Performance Dashboard - Sales & Profit Customer Analysis.png
+![Business Performance Dashboard](Business%20Performance%20Dashboard%20-%20Sales%20%26%20Profit%20Customer%20Analysis.png)
 
 ## Project Structure
 
